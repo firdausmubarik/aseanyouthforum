@@ -321,7 +321,7 @@ select > option[value=""] {
 }
 .sptp-page-loading-image {
     background-color: #fff;
-    background-image: url(../../../../../../../external.html?link=https://festival.aseanyouthforum.org/wp-content/plugins/team-free/src/Frontend/img/Spinner-1s-50px.gif);
+    background-image: url(../img/Spinner-1s-50px.gif);
     background-repeat: no-repeat;
     background-position: center center;
     position: absolute;

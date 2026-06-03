@@ -8,8 +8,8 @@
 .wp_teamshowcase_slider{padding-bottom:30px;}
 .wp_teamshowcase_slider .slick-arrow{text-indent:-99999px; padding:0px !important; margin:0px !important; border-radius:0px !important}
 .wp_teamshowcase_slider button.slick-arrow {background-color: transparent!important; width:15px; height:26px; position:absolute; z-index:99; border:0px !important;padding:0 !important; margin:0px !important; border-radius:0px !important;cursor:pointer !important;box-shadow:none !important;}
-.wp_teamshowcase_slider button.slick-next, .wp_teamshowcase_slider button.slick-next:hover,  .wp_teamshowcase_slider button.slick-next:focus{background:url(../../../../../../external.html?link=https://festival.aseanyouthforum.org/wp-content/plugins/wp-team-showcase-and-slider/assets/css/arrow-right.png) 0 0 no-repeat !important; background-size:15px 26px !important;}
-.wp_teamshowcase_slider button.slick-prev, .wp_teamshowcase_slider button.slick-prev:hover, .wp_teamshowcase_slider button.slick-prev:focus{background:url(../../../../../../external.html?link=https://festival.aseanyouthforum.org/wp-content/plugins/wp-team-showcase-and-slider/assets/css/arrow-left.png) 0 0 no-repeat !important;background-size:15px 26px !important;}
+.wp_teamshowcase_slider button.slick-next, .wp_teamshowcase_slider button.slick-next:hover,  .wp_teamshowcase_slider button.slick-next:focus{background:url(arrow-right.png) 0 0 no-repeat !important; background-size:15px 26px !important;}
+.wp_teamshowcase_slider button.slick-prev, .wp_teamshowcase_slider button.slick-prev:hover, .wp_teamshowcase_slider button.slick-prev:focus{background:url(arrow-left.png) 0 0 no-repeat !important;background-size:15px 26px !important;}
 .wp_teamshowcase_slider .slick-dots{padding:0 !important; margin:0 !important; position:absolute; bottom:10px; text-align:center;}
 .wp_teamshowcase_slider .slick-dots li button{text-indent:-99999px;}
 .wp_teamshowcase_slider .slick-dots li {list-style:none !important; display:inline-block !important; margin:0 2px !important; padding:0px !important; width:10px !important; height:10px !important; }
