@@ -1,0 +1,86 @@
+
+
+
+
+
+
+
+
+
+
+
+
+.fl-node-61f8b617283c8.fl-row-fixed-width, .fl-node-61f8b617283c8 .fl-row-fixed-width {
+	max-width: 781.99px;
+}
+
+
+
+
+.fl-node-61f8b600bb0a4 {
+	width: 100%;
+}
+
+
+
+
+.fl-node-61f8b6172d2a2 {
+	width: 100%;
+}
+
+
+
+
+.fl-node-61f8bb3698c87 {
+	width: 50%;
+}
+
+
+
+
+.fl-node-61f8bb3698d2c {
+	width: 50%;
+}
+img.mfp-img {
+    padding-bottom: 40px !important;
+}
+
+/* Support for object-fit */
+.fl-builder-edit .fl-fill-container img {
+	transition: object-position .5s;
+}
+
+.fl-fill-container :is(.fl-module-content, .fl-photo, .fl-photo-content, img) {
+	height: 100% !important;
+	width: 100% !important;
+}
+
+@media (max-width: 768px) { /* Mobile Photo */
+.fl-photo-content,
+.fl-photo-img {
+	max-width: 100%;
+} }.fl-node-61f8b600b7bf8, .fl-node-61f8b600b7bf8 .fl-photo {
+	text-align: center;
+}
+.fl-builder-content .fl-node-61f8b61727ba7 .fl-rich-text, .fl-builder-content .fl-node-61f8b61727ba7 .fl-rich-text *:not(b, strong) {
+	font-family: Times, Georgia, serif;
+	font-weight: 400;
+}
+.fl-builder-content .fl-node-61f8bb6d91aab .fl-rich-text, .fl-builder-content .fl-node-61f8bb6d91aab .fl-rich-text *:not(b, strong) {
+	font-family: Times, Georgia, serif;
+	font-weight: 300;
+}
+.fl-builder-content .fl-node-61f8bb85983bf .fl-rich-text, .fl-builder-content .fl-node-61f8bb85983bf .fl-rich-text *:not(b, strong) {
+	font-family: Times, Georgia, serif;
+	font-weight: 300;
+}
+
+/* Start Global Nodes CSS */
+
+/* End Global Nodes CSS */
+
+
+/* Start Layout CSS */
+
+/* End Layout CSS */
+
